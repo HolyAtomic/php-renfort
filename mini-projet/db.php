@@ -23,6 +23,6 @@ function e($input){
     return htmlspecialchars($input, ENT_QUOTES, 'utf-8');
 }
 function redirect($url){
-    header('Location: $url');
+    header("Location: $url");
     exit;
 }
